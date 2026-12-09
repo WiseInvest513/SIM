@@ -126,7 +126,7 @@ export default async function OrdersPage() {
                     <div className="flex items-start gap-2 text-sm bg-blue-500/10 border border-blue-500/20 rounded-lg px-4 py-3 mb-3">
                       <Truck className="w-4 h-4 text-blue-400 flex-shrink-0 mt-0.5" />
                       <div className="min-w-0">
-                        <span className="text-gray-400">快递单号：</span>
+                        <span className="text-gray-400">韵达快递 · 快递单号：</span>
                         <span className="font-mono text-blue-400 select-all break-all">{order.tracking_number}</span>
                       </div>
                     </div>
